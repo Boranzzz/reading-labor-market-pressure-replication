@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the paper and original data sources when using these replication materials."
+type: software
+title: "Reading Labor-Market Pressure Through Buffer Sectors: A Measurement Framework — Replication Materials"
+authors:
+  - family-names: "Zhang"
+    given-names: "Boran"
+version: "2026.12.09"
+date-released: 2026-12-09
+repository-code: "https://github.com/Boranzzz/reading-labor-market-pressure-replication"
+url: "https://boranzzz.github.io/research/"
